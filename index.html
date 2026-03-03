@@ -1,0 +1,864 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="SendRight — Automated cold outreach that finds leads, sends personalized emails, and gets replies. Whether you're a business, student, or freelancer — we handle the outreach so you can focus on what matters.">
+    <meta name="keywords"
+        content="cold email, outreach, lead generation, email automation, sales automation, student outreach, SendRight">
+    <title>SendRight — Cold Outreach That Actually Gets Replies</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+    <!-- ===== NAVBAR ===== -->
+    <nav id="navbar" class="navbar">
+        <div class="nav-container">
+            <a href="#" class="nav-logo">
+                <span class="logo-icon">
+                    <svg width="28" height="28" viewBox="0 0 28 28" fill="none">
+                        <rect width="28" height="28" rx="6" fill="url(#logo-grad)" />
+                        <path d="M7 10L14 15L21 10M7 18L14 13L21 18" stroke="white" stroke-width="2"
+                            stroke-linecap="round" stroke-linejoin="round" />
+                        <defs>
+                            <linearGradient id="logo-grad" x1="0" y1="0" x2="28" y2="28">
+                                <stop stop-color="#4F46E5" />
+                                <stop offset="1" stop-color="#06B6D4" />
+                            </linearGradient>
+                        </defs>
+                    </svg>
+                </span>
+                <span class="logo-text">SendRight</span>
+            </a>
+            <ul id="nav-menu" class="nav-menu">
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#features" class="nav-link">Features</a></li>
+                <li><a href="#how-it-works" class="nav-link">How It Works</a></li>
+                <li><a href="#testimonials" class="nav-link">Testimonials</a></li>
+                <li><a href="#pricing" class="nav-link">Pricing</a></li>
+                <li><a href="#faq" class="nav-link">FAQ</a></li>
+            </ul>
+            <div class="nav-actions">
+                <a href="#cta" class="btn btn-primary btn-nav">Get Started</a>
+                <button id="nav-toggle" class="nav-toggle" aria-label="Toggle navigation">
+                    <span></span><span></span><span></span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- ===== HERO ===== -->
+    <section id="hero" class="hero">
+        <div class="hero-glow"></div>
+        <div class="hero-grid-bg"></div>
+        <div class="container hero-content">
+            <div class="hero-badge animate-on-scroll">
+                <span class="badge-dot"></span>
+                Now in Early Access
+            </div>
+            <h1 class="hero-title animate-on-scroll">
+                Your outreach,<br>
+                <span class="gradient-text">on autopilot.</span>
+            </h1>
+            <p class="hero-subtitle animate-on-scroll">
+                Stop spending hours hunting for leads and crafting cold emails that go nowhere. SendRight finds your
+                ideal prospects, writes personalized messages, and lands in inboxes that actually get opened.
+            </p>
+            <div class="hero-cta animate-on-scroll">
+                <a href="#cta" class="btn btn-primary btn-lg">Get Started Free</a>
+                <a href="#how-it-works" class="btn btn-ghost btn-lg">See How It Works</a>
+            </div>
+            <div class="hero-stats animate-on-scroll">
+                <div class="stat">
+                    <span class="stat-number">3x</span>
+                    <span class="stat-label">Higher reply rates</span>
+                </div>
+                <div class="stat-divider"></div>
+                <div class="stat">
+                    <span class="stat-number">10k+</span>
+                    <span class="stat-label">Leads sourced daily</span>
+                </div>
+                <div class="stat-divider"></div>
+                <div class="stat">
+                    <span class="stat-number">85%</span>
+                    <span class="stat-label">Inbox placement</span>
+                </div>
+            </div>
+        </div>
+        <div class="hero-visual animate-on-scroll">
+            <div class="hero-mockup">
+                <div class="mockup-header">
+                    <span class="mockup-dot red"></span>
+                    <span class="mockup-dot yellow"></span>
+                    <span class="mockup-dot green"></span>
+                    <span class="mockup-title">Our Impact So Far</span>
+                </div>
+                <div class="mockup-body">
+                    <div class="mockup-main" style="width:100%;">
+                        <div class="mockup-stat-row">
+                            <div class="mockup-stat-card">
+                                <div class="msc-label">Emails Delivered</div>
+                                <div class="msc-value">1.2M+</div>
+                                <div class="msc-bar">
+                                    <div class="msc-bar-fill" style="width:88%"></div>
+                                </div>
+                            </div>
+                            <div class="mockup-stat-card">
+                                <div class="msc-label">Avg. Open Rate</div>
+                                <div class="msc-value">64.2%</div>
+                                <div class="msc-bar">
+                                    <div class="msc-bar-fill accent" style="width:64%"></div>
+                                </div>
+                            </div>
+                            <div class="mockup-stat-card">
+                                <div class="msc-label">Replies Generated</div>
+                                <div class="msc-value">38,400+</div>
+                                <div class="msc-bar">
+                                    <div class="msc-bar-fill green" style="width:52%"></div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="mockup-activity">
+                            <div class="activity-header">Recent Success Stories</div>
+                            <div class="activity-row"><span class="activity-dot replied"></span> A startup
+                                <strong>booked 23 demos</strong> in their first week
+                            </div>
+                            <div class="activity-row"><span class="activity-dot opened"></span> A student landed
+                                <strong>3 research internships</strong> via cold outreach
+                            </div>
+                            <div class="activity-row"><span class="activity-dot sent"></span> An agency
+                                <strong>scaled to 12 clients</strong> in under 60 days
+                            </div>
+                            <div class="activity-row"><span class="activity-dot replied"></span> A freelancer
+                                <strong>filled their pipeline</strong> for the entire quarter
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <p class="scroll-hint animate-on-scroll">Scroll to explore</p>
+    </section>
+
+    <!-- ===== ABOUT / INTRO ===== -->
+    <section id="about" class="section about">
+        <div class="container">
+            <div class="section-label animate-on-scroll">Introducing SendRight</div>
+            <h2 class="section-title animate-on-scroll">
+                Cold outreach shouldn't feel like a cold call.
+            </h2>
+            <p class="section-description animate-on-scroll">
+                We built SendRight because outbound outreach is broken — for businesses and individuals alike. Whether
+                you're a founder chasing your first customers, a sales team scaling pipeline, or a student reaching
+                out to recruiters and professors, SendRight replaces the grind with an intelligent outreach engine.
+                We find the right people, write the right message, and deliver it at the right time. You just sit back
+                and check your inbox for replies.
+            </p>
+        </div>
+    </section>
+
+    <!-- ===== FEATURES ===== -->
+    <section id="features" class="section features">
+        <div class="container">
+            <div class="section-label animate-on-scroll">Core Features</div>
+            <h2 class="section-title animate-on-scroll">
+                Everything you need to fill your pipeline.
+            </h2>
+            <div class="features-grid">
+                <div class="feature-card animate-on-scroll">
+                    <div class="feature-icon">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="url(#feat1)"
+                            stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                            <circle cx="11" cy="11" r="8" />
+                            <line x1="21" y1="21" x2="16.65" y2="16.65" />
+                            <defs>
+                                <linearGradient id="feat1" x1="0" y1="0" x2="24" y2="24">
+                                    <stop stop-color="#4F46E5" />
+                                    <stop offset="1" stop-color="#06B6D4" />
+                                </linearGradient>
+                            </defs>
+                        </svg>
+                    </div>
+                    <h3 class="feature-title">Lead Discovery</h3>
+                    <p class="feature-desc">
+                        Stop Googling for contacts. SendRight taps into vast databases to surface verified
+                        decision-makers who match your ideal customer profile — complete with emails, titles, and
+                        company intel.
+                    </p>
+                </div>
+                <div class="feature-card animate-on-scroll">
+                    <div class="feature-icon">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="url(#feat2)"
+                            stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z" />
+                            <polyline points="22,6 12,13 2,6" />
+                            <defs>
+                                <linearGradient id="feat2" x1="0" y1="0" x2="24" y2="24">
+                                    <stop stop-color="#4F46E5" />
+                                    <stop offset="1" stop-color="#06B6D4" />
+                                </linearGradient>
+                            </defs>
+                        </svg>
+                    </div>
+                    <h3 class="feature-title">Smart Outreach</h3>
+                    <p class="feature-desc">
+                        Every email feels personally written. Our engine personalizes subject lines, opening hooks, and
+                        value propositions based on each prospect's role, industry, and recent activity.
+                    </p>
+                </div>
+                <div class="feature-card animate-on-scroll">
+                    <div class="feature-icon">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="url(#feat3)"
+                            stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                            <polyline points="22 12 18 12 15 21 9 3 6 12 2 12" />
+                            <defs>
+                                <linearGradient id="feat3" x1="0" y1="0" x2="24" y2="24">
+                                    <stop stop-color="#4F46E5" />
+                                    <stop offset="1" stop-color="#06B6D4" />
+                                </linearGradient>
+                            </defs>
+                        </svg>
+                    </div>
+                    <h3 class="feature-title">High Reply Rates</h3>
+                    <p class="feature-desc">
+                        Our deliverability engine warms your domain, rotates sending accounts, and optimizes send times
+                        — so your emails land in the primary inbox, not spam. Expect reply rates 3x the industry
+                        average.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== USE CASES ===== -->
+    <section id="use-cases" class="section use-cases">
+        <div class="container">
+            <div class="section-label animate-on-scroll">Use Cases</div>
+            <h2 class="section-title animate-on-scroll">
+                Built for anyone who needs to make the right connections.
+            </h2>
+            <div class="tabs animate-on-scroll">
+                <button class="tab-btn active" data-tab="startups">Startups</button>
+                <button class="tab-btn" data-tab="sales">Sales Teams</button>
+                <button class="tab-btn" data-tab="agencies">Agencies</button>
+                <button class="tab-btn" data-tab="freelancers">Freelancers</button>
+                <button class="tab-btn" data-tab="students">Students</button>
+            </div>
+            <div class="tab-panels">
+                <div id="tab-startups" class="tab-panel active">
+                    <div class="tab-panel-inner">
+                        <div class="tab-text">
+                            <h3>Launch faster, grow louder</h3>
+                            <p>You've built something great — now you need people to see it. SendRight helps early-stage
+                                startups reach hundreds of qualified prospects every week without hiring a full sales
+                                team. Plug in your ICP, and let us handle the rest while you focus on building.</p>
+                            <a href="#cta" class="btn btn-primary">Get Started</a>
+                        </div>
+                        <div class="tab-visual">
+                            <div class="tab-visual-card">
+                                <div class="tvc-icon">
+                                    <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="url(#uc1)"
+                                        stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                                        <path d="M12 2L2 7l10 5 10-5-10-5z" />
+                                        <path d="M2 17l10 5 10-5" />
+                                        <path d="M2 12l10 5 10-5" />
+                                        <defs>
+                                            <linearGradient id="uc1" x1="0" y1="0" x2="24" y2="24">
+                                                <stop stop-color="#4F46E5" />
+                                                <stop offset="1" stop-color="#06B6D4" />
+                                            </linearGradient>
+                                        </defs>
+                                    </svg>
+                                </div>
+                                <div class="tvc-stat">+340%</div>
+                                <div class="tvc-label">Pipeline growth in 30 days</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div id="tab-sales" class="tab-panel">
+                    <div class="tab-panel-inner">
+                        <div class="tab-text">
+                            <h3>Close more, prospect less</h3>
+                            <p>Your reps should be having conversations, not researching LinkedIn for hours. SendRight
+                                automates the top of the funnel so your team can spend their energy where it counts — on
+                                calls and closings. Integrate with your CRM and watch your pipeline fill itself.</p>
+                            <a href="#cta" class="btn btn-primary">Get Started</a>
+                        </div>
+                        <div class="tab-visual">
+                            <div class="tab-visual-card">
+                                <div class="tvc-icon">
+                                    <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="url(#uc2)"
+                                        stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                                        <path
+                                            d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6 19.79 19.79 0 01-3.07-8.67A2 2 0 014.11 2h3a2 2 0 012 1.72 12.84 12.84 0 00.7 2.81 2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45 12.84 12.84 0 002.81.7A2 2 0 0122 16.92z" />
+                                        <defs>
+                                            <linearGradient id="uc2" x1="0" y1="0" x2="24" y2="24">
+                                                <stop stop-color="#4F46E5" />
+                                                <stop offset="1" stop-color="#06B6D4" />
+                                            </linearGradient>
+                                        </defs>
+                                    </svg>
+                                </div>
+                                <div class="tvc-stat">2.5x</div>
+                                <div class="tvc-label">More qualified meetings booked</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div id="tab-agencies" class="tab-panel">
+                    <div class="tab-panel-inner">
+                        <div class="tab-text">
+                            <h3>Scale client acquisition on repeat</h3>
+                            <p>Agencies need a steady stream of new business. SendRight lets you run outreach campaigns
+                                for your own pipeline — or even offer cold email as a white-label service to your
+                                clients. Multi-tenant, multi-campaign, zero hassle.</p>
+                            <a href="#cta" class="btn btn-primary">Get Started</a>
+                        </div>
+                        <div class="tab-visual">
+                            <div class="tab-visual-card">
+                                <div class="tvc-icon">
+                                    <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="url(#uc3)"
+                                        stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                                        <rect x="2" y="7" width="20" height="14" rx="2" ry="2" />
+                                        <path d="M16 7V5a2 2 0 00-2-2h-4a2 2 0 00-2 2v2" />
+                                        <line x1="12" y1="12" x2="12" y2="12.01" />
+                                        <defs>
+                                            <linearGradient id="uc3" x1="0" y1="0" x2="24" y2="24">
+                                                <stop stop-color="#4F46E5" />
+                                                <stop offset="1" stop-color="#06B6D4" />
+                                            </linearGradient>
+                                        </defs>
+                                    </svg>
+                                </div>
+                                <div class="tvc-stat">15+</div>
+                                <div class="tvc-label">Campaigns running simultaneously</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div id="tab-freelancers" class="tab-panel">
+                    <div class="tab-panel-inner">
+                        <div class="tab-text">
+                            <h3>Land clients while you sleep</h3>
+                            <p>No more feast-or-famine cycles. Set up a SendRight campaign once, and let it run in the
+                                background — reaching potential clients with personalized pitches while you focus on
+                                delivering great work for your current ones.</p>
+                            <a href="#cta" class="btn btn-primary">Get Started</a>
+                        </div>
+                        <div class="tab-visual">
+                            <div class="tab-visual-card">
+                                <div class="tvc-icon">
+                                    <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="url(#uc4)"
+                                        stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                                        <path d="M20 21v-2a4 4 0 00-4-4H8a4 4 0 00-4 4v2" />
+                                        <circle cx="12" cy="7" r="4" />
+                                        <defs>
+                                            <linearGradient id="uc4" x1="0" y1="0" x2="24" y2="24">
+                                                <stop stop-color="#4F46E5" />
+                                                <stop offset="1" stop-color="#06B6D4" />
+                                            </linearGradient>
+                                        </defs>
+                                    </svg>
+                                </div>
+                                <div class="tvc-stat">8hrs</div>
+                                <div class="tvc-label">Saved per week on prospecting</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div id="tab-students" class="tab-panel">
+                    <div class="tab-panel-inner">
+                        <div class="tab-text">
+                            <h3>Open doors that feel closed</h3>
+                            <p>Whether you're cold emailing recruiters for internships, reaching out to professors for
+                                research recommendations, or contacting PhD programs at universities — SendRight helps
+                                you write compelling, professional emails that actually get read. No awkward templates,
+                                no guesswork, just replies in your inbox.</p>
+                            <a href="#cta" class="btn btn-primary">Get Started</a>
+                        </div>
+                        <div class="tab-visual">
+                            <div class="tab-visual-card">
+                                <div class="tvc-icon">
+                                    <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="url(#uc5)"
+                                        stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                                        <path d="M2 3h6a4 4 0 014 4v14a3 3 0 00-3-3H2z" />
+                                        <path d="M22 3h-6a4 4 0 00-4 4v14a3 3 0 013-3h7z" />
+                                        <defs>
+                                            <linearGradient id="uc5" x1="0" y1="0" x2="24" y2="24">
+                                                <stop stop-color="#4F46E5" />
+                                                <stop offset="1" stop-color="#06B6D4" />
+                                            </linearGradient>
+                                        </defs>
+                                    </svg>
+                                </div>
+                                <div class="tvc-stat">4x</div>
+                                <div class="tvc-label">More responses from professors &amp; recruiters</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== HOW IT WORKS ===== -->
+    <section id="how-it-works" class="section how-it-works">
+        <div class="container">
+            <div class="section-label animate-on-scroll">How It Works</div>
+            <h2 class="section-title animate-on-scroll">
+                Three steps. Zero guesswork.
+            </h2>
+            <div class="steps-grid">
+                <div class="step-card animate-on-scroll">
+                    <div class="step-number">01</div>
+                    <div class="step-line"></div>
+                    <h3 class="step-title">Connect</h3>
+                    <p class="step-desc">Tell us who you're trying to reach — your ideal customer profile, industry,
+                        company size, and geography. We'll handle the targeting from there.</p>
+                </div>
+                <div class="step-card animate-on-scroll">
+                    <div class="step-number">02</div>
+                    <div class="step-line"></div>
+                    <h3 class="step-title">Target</h3>
+                    <p class="step-desc">SendRight sources verified leads matching your criteria, crafts personalized
+                        email sequences, and schedules them for optimal deliverability.</p>
+                </div>
+                <div class="step-card animate-on-scroll">
+                    <div class="step-number">03</div>
+                    <div class="step-line"></div>
+                    <h3 class="step-title">Convert</h3>
+                    <p class="step-desc">Replies land directly in your inbox. We handle everything from prospecting to
+                        delivery — you just focus on the conversations that matter.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== BENEFITS ===== -->
+    <section id="benefits" class="section benefits">
+        <div class="container">
+            <div class="section-label animate-on-scroll">Benefits</div>
+            <h2 class="section-title animate-on-scroll">
+                The unfair advantage your outbound deserves.
+            </h2>
+            <div class="benefits-grid">
+                <div class="benefit-tile animate-on-scroll">
+                    <div class="benefit-icon">
+                        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="url(#ben1)"
+                            stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                            <circle cx="12" cy="12" r="10" />
+                            <polyline points="12 6 12 12 16 14" />
+                            <defs>
+                                <linearGradient id="ben1" x1="0" y1="0" x2="24" y2="24">
+                                    <stop stop-color="#4F46E5" />
+                                    <stop offset="1" stop-color="#06B6D4" />
+                                </linearGradient>
+                            </defs>
+                        </svg>
+                    </div>
+                    <h4 class="benefit-title">Hours Reclaimed</h4>
+                    <p class="benefit-desc">Automate prospecting and let your team focus on conversations that close.
+                    </p>
+                </div>
+                <div class="benefit-tile animate-on-scroll">
+                    <div class="benefit-icon">
+                        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="url(#ben2)"
+                            stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                            <circle cx="12" cy="12" r="10" />
+                            <circle cx="12" cy="12" r="6" />
+                            <circle cx="12" cy="12" r="2" />
+                            <defs>
+                                <linearGradient id="ben2" x1="0" y1="0" x2="24" y2="24">
+                                    <stop stop-color="#4F46E5" />
+                                    <stop offset="1" stop-color="#06B6D4" />
+                                </linearGradient>
+                            </defs>
+                        </svg>
+                    </div>
+                    <h4 class="benefit-title">Precision Targeting</h4>
+                    <p class="benefit-desc">Reach decision-makers who actually want to hear from you — no spray and
+                        pray.</p>
+                </div>
+                <div class="benefit-tile animate-on-scroll">
+                    <div class="benefit-icon">
+                        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="url(#ben3)"
+                            stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M12 20h9" />
+                            <path d="M16.5 3.5a2.121 2.121 0 013 3L7 19l-4 1 1-4L16.5 3.5z" />
+                            <defs>
+                                <linearGradient id="ben3" x1="0" y1="0" x2="24" y2="24">
+                                    <stop stop-color="#4F46E5" />
+                                    <stop offset="1" stop-color="#06B6D4" />
+                                </linearGradient>
+                            </defs>
+                        </svg>
+                    </div>
+                    <h4 class="benefit-title">Emails That Sound Human</h4>
+                    <p class="benefit-desc">Every message reads like it was written by your best SDR, not by a template.
+                    </p>
+                </div>
+                <div class="benefit-tile animate-on-scroll">
+                    <div class="benefit-icon">
+                        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="url(#ben4)"
+                            stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z" />
+                            <polyline points="22,6 12,13 2,6" />
+                            <defs>
+                                <linearGradient id="ben4" x1="0" y1="0" x2="24" y2="24">
+                                    <stop stop-color="#4F46E5" />
+                                    <stop offset="1" stop-color="#06B6D4" />
+                                </linearGradient>
+                            </defs>
+                        </svg>
+                    </div>
+                    <h4 class="benefit-title">Inbox, Not Spam</h4>
+                    <p class="benefit-desc">Domain warm-up, rotation, and send optimization keep your deliverability
+                        sky-high.</p>
+                </div>
+                <div class="benefit-tile animate-on-scroll">
+                    <div class="benefit-icon">
+                        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="url(#ben5)"
+                            stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                            <line x1="18" y1="20" x2="18" y2="10" />
+                            <line x1="12" y1="20" x2="12" y2="4" />
+                            <line x1="6" y1="20" x2="6" y2="14" />
+                            <defs>
+                                <linearGradient id="ben5" x1="0" y1="0" x2="24" y2="24">
+                                    <stop stop-color="#4F46E5" />
+                                    <stop offset="1" stop-color="#06B6D4" />
+                                </linearGradient>
+                            </defs>
+                        </svg>
+                    </div>
+                    <h4 class="benefit-title">Real-Time Analytics</h4>
+                    <p class="benefit-desc">Track every open, click, and reply so you know exactly what's working.</p>
+                </div>
+                <div class="benefit-tile animate-on-scroll">
+                    <div class="benefit-icon">
+                        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="url(#ben6)"
+                            stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                            <rect x="3" y="11" width="18" height="11" rx="2" ry="2" />
+                            <path d="M7 11V7a5 5 0 0110 0v4" />
+                            <defs>
+                                <linearGradient id="ben6" x1="0" y1="0" x2="24" y2="24">
+                                    <stop stop-color="#4F46E5" />
+                                    <stop offset="1" stop-color="#06B6D4" />
+                                </linearGradient>
+                            </defs>
+                        </svg>
+                    </div>
+                    <h4 class="benefit-title">Data You Can Trust</h4>
+                    <p class="benefit-desc">Enterprise-grade security. Your data, your leads, fully protected.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== TESTIMONIALS ===== -->
+    <section id="testimonials" class="section testimonials">
+        <div class="container">
+            <div class="section-label animate-on-scroll">Testimonials</div>
+            <h2 class="section-title animate-on-scroll">
+                What our early users are saying
+            </h2>
+            <div class="testimonial-carousel animate-on-scroll">
+                <div class="carousel-track" id="carousel-track">
+                    <div class="testimonial-card">
+                        <p class="testimonial-quote">"We went from 50 cold emails a week to 500 — and our reply rate
+                            actually went up. SendRight figured out the messaging better than our own team could."</p>
+                        <div class="testimonial-author">
+                            <div class="author-avatar">AK</div>
+                            <div>
+                                <div class="author-name">Arjun Kapoor</div>
+                                <div class="author-role">Founder, NexaTech</div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="testimonial-card">
+                        <p class="testimonial-quote">"Before SendRight, I spent half my day on LinkedIn prospecting. Now
+                            I spend it closing. The lead quality is genuinely impressive — these aren't random
+                            contacts."</p>
+                        <div class="testimonial-author">
+                            <div class="author-avatar">RM</div>
+                            <div>
+                                <div class="author-name">Rachel Martinez</div>
+                                <div class="author-role">Head of Sales, Growthly</div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="testimonial-card">
+                        <p class="testimonial-quote">"As an agency, we needed something we could scale across multiple
+                            client campaigns. SendRight handles it all without breaking a sweat. A game-changer for our
+                            business."</p>
+                        <div class="testimonial-author">
+                            <div class="author-avatar">DW</div>
+                            <div>
+                                <div class="author-name">David Warren</div>
+                                <div class="author-role">CEO, Outbound Labs</div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="testimonial-card">
+                        <p class="testimonial-quote">"I'm a solo consultant and SendRight honestly feels like having a
+                            full-time SDR working for me. I've booked more discovery calls this month than in the entire
+                            last quarter."</p>
+                        <div class="testimonial-author">
+                            <div class="author-avatar">PS</div>
+                            <div>
+                                <div class="author-name">Priya Sharma</div>
+                                <div class="author-role">Independent Consultant</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="carousel-controls">
+                    <button id="carousel-prev" class="carousel-btn" aria-label="Previous testimonial">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2">
+                            <polyline points="15 18 9 12 15 6" />
+                        </svg>
+                    </button>
+                    <div class="carousel-dots" id="carousel-dots">
+                        <span class="dot active"></span>
+                        <span class="dot"></span>
+                        <span class="dot"></span>
+                        <span class="dot"></span>
+                    </div>
+                    <button id="carousel-next" class="carousel-btn" aria-label="Next testimonial">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2">
+                            <polyline points="9 18 15 12 9 6" />
+                        </svg>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== PRICING ===== -->
+    <section id="pricing" class="section pricing">
+        <div class="container pricing-simple">
+            <div class="section-label animate-on-scroll">Pricing</div>
+            <h2 class="section-title animate-on-scroll">
+                Flexible plans, tailored to your goals.
+            </h2>
+            <p class="section-description animate-on-scroll pricing-desc-text">
+                Every team is different, and so is every outreach goal. Whether you're a solo founder sending your
+                first fifty emails or an enterprise team running campaigns at scale — we'll put together a plan that
+                works for you. Reach out and let's talk about what fits best.
+            </p>
+            <a href="#cta" class="btn btn-primary btn-lg animate-on-scroll">Contact Us for Pricing</a>
+        </div>
+    </section>
+
+    <!-- ===== FAQ ===== -->
+    <section id="faq" class="section faq">
+        <div class="container">
+            <div class="section-label animate-on-scroll">FAQ</div>
+            <h2 class="section-title animate-on-scroll">
+                Your questions, answered
+            </h2>
+            <div class="faq-list">
+                <div class="faq-item animate-on-scroll">
+                    <button class="faq-question" aria-expanded="false">
+                        <span>What exactly does SendRight do?</span>
+                        <span class="faq-icon">+</span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>SendRight is an end-to-end cold outreach service. We find verified leads matching your ideal
+                            profile, write personalized email sequences, and send them at optimal times to maximize
+                            deliverability and replies. Everything is handled from our end — you simply receive replies
+                            directly in your inbox. Think of it as your outbound sales team on autopilot.</p>
+                    </div>
+                </div>
+                <div class="faq-item animate-on-scroll">
+                    <button class="faq-question" aria-expanded="false">
+                        <span>Will the emails land in spam?</span>
+                        <span class="faq-icon">+</span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>We take deliverability seriously. SendRight includes automated domain warm-up, mailbox
+                            rotation, send throttling, and SPF/DKIM/DMARC setup guidance. Our average inbox placement
+                            rate is 85%, which is well above the industry standard.</p>
+                    </div>
+                </div>
+                <div class="faq-item animate-on-scroll">
+                    <button class="faq-question" aria-expanded="false">
+                        <span>Do I need technical knowledge to use it?</span>
+                        <span class="faq-icon">+</span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Not at all. Just tell us who you want to reach and what your goals are — we handle everything
+                            from there. Whether you're a startup founder, sales leader, or a student trying to reach
+                            recruiters, no technical setup is required on your end.</p>
+                    </div>
+                </div>
+                <div class="faq-item animate-on-scroll">
+                    <button class="faq-question" aria-expanded="false">
+                        <span>Can students use SendRight?</span>
+                        <span class="faq-icon">+</span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Absolutely. SendRight is perfect for students looking to cold email recruiters for job or
+                            internship opportunities, reach out to professors for research recommendations, or contact
+                            universities for PhD and graduate school admissions. We craft professional, personalized
+                            emails that make a great first impression.</p>
+                    </div>
+                </div>
+                <div class="faq-item animate-on-scroll">
+                    <button class="faq-question" aria-expanded="false">
+                        <span>How does pricing work?</span>
+                        <span class="faq-icon">+</span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>We offer flexible pricing tailored to your specific needs — there's no one-size-fits-all
+                            plan. Reach out to us via the contact section below and we'll work out a plan that matches
+                            your outreach volume, target audience, and goals.</p>
+                    </div>
+                </div>
+                <div class="faq-item animate-on-scroll">
+                    <button class="faq-question" aria-expanded="false">
+                        <span>Do I get a dashboard or do you handle everything?</span>
+                        <span class="faq-icon">+</span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>We handle everything from our end — lead sourcing, email writing, sending, and deliverability
+                            optimization. You don't need to manage any dashboard or tool. Replies from your outreach
+                            campaigns will land directly in your email inbox, ready for you to follow up on.</p>
+                    </div>
+                </div>
+                <div class="faq-item animate-on-scroll">
+                    <button class="faq-question" aria-expanded="false">
+                        <span>How can I get started or get support?</span>
+                        <span class="faq-icon">+</span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Just scroll down to the contact section or click "Get Started" in the navigation bar. You can
+                            call us, email us, or visit during working hours. Our team typically responds within 24
+                            hours.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== CTA / CONTACT ===== -->
+    <section id="cta" class="section cta">
+        <div class="cta-glow"></div>
+        <div class="container">
+            <h2 class="cta-title animate-on-scroll">
+                Ready to turn cold leads<br>into warm conversations?
+            </h2>
+            <p class="cta-subtitle animate-on-scroll">
+                Get in touch with us — we'd love to hear from you and help you get started.
+            </p>
+            <div class="contact-grid animate-on-scroll">
+                <div class="contact-card">
+                    <div class="contact-icon">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="url(#ct1)"
+                            stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                            <path
+                                d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6 19.79 19.79 0 01-3.07-8.67A2 2 0 014.11 2h3a2 2 0 012 1.72 12.84 12.84 0 00.7 2.81 2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45 12.84 12.84 0 002.81.7A2 2 0 0122 16.92z" />
+                            <defs>
+                                <linearGradient id="ct1" x1="0" y1="0" x2="24" y2="24">
+                                    <stop stop-color="#4F46E5" />
+                                    <stop offset="1" stop-color="#06B6D4" />
+                                </linearGradient>
+                            </defs>
+                        </svg>
+                    </div>
+                    <h4 class="contact-label">Call Us</h4>
+                    <p class="contact-value">+91 98765 43210</p>
+                </div>
+                <div class="contact-card">
+                    <div class="contact-icon">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="url(#ct2)"
+                            stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z" />
+                            <polyline points="22,6 12,13 2,6" />
+                            <defs>
+                                <linearGradient id="ct2" x1="0" y1="0" x2="24" y2="24">
+                                    <stop stop-color="#4F46E5" />
+                                    <stop offset="1" stop-color="#06B6D4" />
+                                </linearGradient>
+                            </defs>
+                        </svg>
+                    </div>
+                    <h4 class="contact-label">Email Us</h4>
+                    <p class="contact-value">hello@sendright.com</p>
+                </div>
+                <div class="contact-card">
+                    <div class="contact-icon">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="url(#ct3)"
+                            stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                            <circle cx="12" cy="12" r="10" />
+                            <polyline points="12 6 12 12 16 14" />
+                            <defs>
+                                <linearGradient id="ct3" x1="0" y1="0" x2="24" y2="24">
+                                    <stop stop-color="#4F46E5" />
+                                    <stop offset="1" stop-color="#06B6D4" />
+                                </linearGradient>
+                            </defs>
+                        </svg>
+                    </div>
+                    <h4 class="contact-label">Working Hours</h4>
+                    <p class="contact-value">Mon – Fri, 9 AM – 6 PM IST</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== FOOTER ===== -->
+    <footer id="footer" class="footer">
+        <div class="container footer-grid">
+            <div class="footer-brand">
+                <a href="#" class="nav-logo">
+                    <span class="logo-icon">
+                        <svg width="28" height="28" viewBox="0 0 28 28" fill="none">
+                            <rect width="28" height="28" rx="6" fill="url(#logo-grad2)" />
+                            <path d="M7 10L14 15L21 10M7 18L14 13L21 18" stroke="white" stroke-width="2"
+                                stroke-linecap="round" stroke-linejoin="round" />
+                            <defs>
+                                <linearGradient id="logo-grad2" x1="0" y1="0" x2="28" y2="28">
+                                    <stop stop-color="#4F46E5" />
+                                    <stop offset="1" stop-color="#06B6D4" />
+                                </linearGradient>
+                            </defs>
+                        </svg>
+                    </span>
+                    <span class="logo-text">SendRight</span>
+                </a>
+                <p class="footer-tagline">Automated cold outreach that gets replies.</p>
+            </div>
+            <div class="footer-links">
+                <h4 class="footer-heading">Navigation</h4>
+                <a href="#about">About</a>
+                <a href="#features">Features</a>
+                <a href="#how-it-works">How It Works</a>
+                <a href="#pricing">Pricing</a>
+                <a href="#faq">FAQ</a>
+            </div>
+            <div class="footer-links">
+                <h4 class="footer-heading">Contact</h4>
+                <a href="tel:+919876543210">+91 98765 43210</a>
+                <a href="mailto:hello@sendright.com">hello@sendright.com</a>
+                <span class="footer-info">Mon – Fri, 9 AM – 6 PM IST</span>
+            </div>
+        </div>
+        <div class="container footer-bottom">
+            <p>&copy; 2026 SendRight. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
